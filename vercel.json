@@ -1,0 +1,30 @@
+{
+  "framework": "nextjs",
+  "regions": [
+    "dxb1"
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/cleanup",
+      "schedule": "0 2 * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/v1/analytics/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/v1/analytics/export/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/admin/export/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/admin/export-products/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/admin/backup-history/route.ts": {
+      "maxDuration": 30
+    }
+  },
+  "name": "hema-modern-furniture"
+}

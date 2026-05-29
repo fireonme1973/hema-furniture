@@ -1,0 +1,153 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "close": "Close",
+    "viewAll": "View All",
+    "currency": "EGP",
+    "currencySymbol": "EGP"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "account": "My Account",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "admin": "Admin Panel"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Create Account",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset Password",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "errors": {
+      "invalidEmail": "Invalid email address",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "passwordsNoMatch": "Passwords do not match",
+      "invalidCredentials": "Invalid email or password",
+      "accountLocked": "Account temporarily locked, please try again later",
+      "tooManyAttempts": "Too many attempts, please wait {minutes} minutes",
+      "emailExists": "This email is already registered",
+      "sessionExpired": "Session expired, please sign in again",
+      "required": "This field is required"
+    }
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added to Cart",
+    "addToWishlist": "Add to Wishlist",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "quantity": "Quantity",
+    "color": "Color",
+    "material": "Material",
+    "dimensions": "Dimensions",
+    "warranty": "Warranty",
+    "warrantyYears": "{count} Year Warranty",
+    "reviews": "Reviews",
+    "noReviews": "No reviews yet",
+    "writeReview": "Write a Review",
+    "relatedProducts": "Related Products",
+    "newBadge": "New",
+    "saleBadge": "Sale",
+    "bestSellerBadge": "Best Seller",
+    "limitedBadge": "Limited",
+    "errors": {
+      "addToCartFailed": "Failed to add item to cart, please try again",
+      "outOfStock": "Sorry, this product is currently out of stock"
+    }
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "emptySubtitle": "Start shopping and explore our collection",
+    "continueShopping": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "discount": "Discount",
+    "total": "Total",
+    "freeShipping": "Free Shipping",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove",
+    "couponCode": "Coupon Code",
+    "applyCoupon": "Apply",
+    "couponApplied": "Coupon applied successfully",
+    "invalidCoupon": "Invalid or expired coupon code",
+    "errors": {
+      "updateFailed": "Failed to update cart"
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "personalInfo": "Personal Information",
+    "shippingAddress": "Shipping Address",
+    "paymentMethod": "Payment Method",
+    "orderSummary": "Order Summary",
+    "placeOrder": "Place Order",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone Number",
+    "street": "Street Address",
+    "city": "City",
+    "governorate": "Governorate",
+    "payment": {
+      "cod": "Cash on Delivery",
+      "card": "Credit Card",
+      "fawry": "Fawry"
+    },
+    "errors": {
+      "required": "Please fill in all required fields",
+      "invalidPhone": "Invalid phone number",
+      "orderFailed": "Failed to place order, please try again"
+    },
+    "success": {
+      "title": "Order Confirmed!",
+      "message": "Thank you for shopping with us. We'll be in touch soon.",
+      "orderNumber": "Order Number"
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "minLength": "Must be at least {min} characters",
+    "maxLength": "Must not exceed {max} characters",
+    "invalidEmail": "Invalid email format",
+    "invalidPhone": "Phone must start with 01 and be 11 digits",
+    "positiveNumber": "Must be a positive number",
+    "invalidFormat": "Invalid format"
+  },
+  "errors": {
+    "generic": "An unexpected error occurred, please try again",
+    "network": "Network connection error",
+    "notFound": "Page not found",
+    "forbidden": "You don't have permission to access this",
+    "serverError": "Server error, please try again later",
+    "tooManyRequests": "Too many requests, please wait before trying again"
+  },
+  "footer": {
+    "tagline": "Modern furniture with exceptional quality",
+    "rights": "© {year} Hema Modern Furniture. All rights reserved.",
+    "followUs": "Follow Us"
+  }
+}

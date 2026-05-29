@@ -1,0 +1,4 @@
+
+# V097 FIX A-01: prevent source code disclosure via public zip files
+public/*.zip
+public/**/*.zip

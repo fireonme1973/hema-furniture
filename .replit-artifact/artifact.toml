@@ -1,0 +1,21 @@
+kind = "web"
+previewPath = "/"
+title = "Hema Furniture"
+version = "1.0.0"
+id = "artifacts/hema-final"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/", "/api" ]
+localPort = 24302
+
+[services.development]
+run = "pnpm --filter @workspace/hema-final run dev"
+
+[services.env]
+PORT = "24302"

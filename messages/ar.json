@@ -1,0 +1,153 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "retry": "إعادة المحاولة",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "close": "إغلاق",
+    "viewAll": "عرض الكل",
+    "currency": "ج.م",
+    "currencySymbol": "EGP"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "about": "من نحن",
+    "contact": "تواصل معنا",
+    "cart": "السلة",
+    "wishlist": "المفضلة",
+    "account": "حسابي",
+    "signIn": "تسجيل الدخول",
+    "signOut": "تسجيل الخروج",
+    "admin": "لوحة التحكم"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "name": "الاسم الكامل",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "resetPassword": "إعادة تعيين كلمة المرور",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "errors": {
+      "invalidEmail": "البريد الإلكتروني غير صحيح",
+      "passwordTooShort": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+      "passwordsNoMatch": "كلمتا المرور غير متطابقتين",
+      "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+      "accountLocked": "تم تعليق الحساب مؤقتاً، يرجى المحاولة لاحقاً",
+      "tooManyAttempts": "محاولات كثيرة جداً، يرجى الانتظار {minutes} دقيقة",
+      "emailExists": "هذا البريد الإلكتروني مسجل مسبقاً",
+      "sessionExpired": "انتهت صلاحية الجلسة، يرجى تسجيل الدخول مجدداً",
+      "required": "هذا الحقل مطلوب"
+    }
+  },
+  "product": {
+    "addToCart": "أضف للسلة",
+    "addedToCart": "تم الإضافة للسلة",
+    "addToWishlist": "أضف للمفضلة",
+    "inStock": "متوفر",
+    "outOfStock": "غير متوفر",
+    "quantity": "الكمية",
+    "color": "اللون",
+    "material": "الخامة",
+    "dimensions": "الأبعاد",
+    "warranty": "الضمان",
+    "warrantyYears": "{count} سنة ضمان",
+    "reviews": "التقييمات",
+    "noReviews": "لا توجد تقييمات بعد",
+    "writeReview": "اكتب تقييماً",
+    "relatedProducts": "منتجات مشابهة",
+    "newBadge": "جديد",
+    "saleBadge": "تخفيض",
+    "bestSellerBadge": "الأكثر مبيعاً",
+    "limitedBadge": "كمية محدودة",
+    "errors": {
+      "addToCartFailed": "فشل إضافة المنتج للسلة، يرجى المحاولة مرة أخرى",
+      "outOfStock": "عذراً، هذا المنتج غير متوفر حالياً"
+    }
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلتك فارغة",
+    "emptySubtitle": "ابدأ التسوق واستكشف مجموعتنا",
+    "continueShopping": "متابعة التسوق",
+    "subtotal": "المجموع الفرعي",
+    "shipping": "الشحن",
+    "discount": "الخصم",
+    "total": "الإجمالي",
+    "freeShipping": "شحن مجاني",
+    "checkout": "إتمام الشراء",
+    "remove": "إزالة",
+    "couponCode": "كود الخصم",
+    "applyCoupon": "تطبيق",
+    "couponApplied": "تم تطبيق كود الخصم",
+    "invalidCoupon": "كود الخصم غير صحيح أو منتهي الصلاحية",
+    "errors": {
+      "updateFailed": "فشل تحديث السلة"
+    }
+  },
+  "checkout": {
+    "title": "إتمام الشراء",
+    "personalInfo": "البيانات الشخصية",
+    "shippingAddress": "عنوان التوصيل",
+    "paymentMethod": "طريقة الدفع",
+    "orderSummary": "ملخص الطلب",
+    "placeOrder": "تأكيد الطلب",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "phone": "رقم الهاتف",
+    "street": "الشارع",
+    "city": "المدينة",
+    "governorate": "المحافظة",
+    "payment": {
+      "cod": "الدفع عند الاستلام",
+      "card": "بطاقة ائتمانية",
+      "fawry": "فوري"
+    },
+    "errors": {
+      "required": "يرجى ملء جميع الحقول المطلوبة",
+      "invalidPhone": "رقم الهاتف غير صحيح",
+      "orderFailed": "فشل تأكيد الطلب، يرجى المحاولة مرة أخرى"
+    },
+    "success": {
+      "title": "تم تأكيد طلبك!",
+      "message": "شكراً لتسوقك معنا. سيتم التواصل معك قريباً.",
+      "orderNumber": "رقم الطلب"
+    }
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "minLength": "يجب أن يكون على الأقل {min} أحرف",
+    "maxLength": "يجب ألا يتجاوز {max} حرف",
+    "invalidEmail": "صيغة البريد الإلكتروني غير صحيحة",
+    "invalidPhone": "رقم الهاتف يجب أن يبدأ بـ 01 ويتكون من 11 رقم",
+    "positiveNumber": "يجب أن يكون رقماً موجباً",
+    "invalidFormat": "الصيغة غير صحيحة"
+  },
+  "errors": {
+    "generic": "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى",
+    "network": "خطأ في الاتصال بالإنترنت",
+    "notFound": "الصفحة غير موجودة",
+    "forbidden": "ليس لديك صلاحية للوصول",
+    "serverError": "خطأ في الخادم، يرجى المحاولة لاحقاً",
+    "tooManyRequests": "محاولات كثيرة جداً، يرجى الانتظار قبل المحاولة مرة أخرى"
+  },
+  "footer": {
+    "tagline": "أثاث عصري بجودة استثنائية",
+    "rights": "© {year} هيما للأثاث العصري. جميع الحقوق محفوظة.",
+    "followUs": "تابعنا"
+  }
+}
